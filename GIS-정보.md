@@ -16,7 +16,7 @@
 통계청 읍면동 경계를 따름
  
 
-서울특별시 |	Seoul Metropolitan City	|서울특별시장	Seoul Metropolitan City Mayor|
+서울특별시 | |	Seoul Metropolitan City	|서울특별시장	Seoul Metropolitan City Mayor|
 광역시	|Metropolitan City	광역시장	Metropolitan City Mayor|
 도	|Do	|도지사	Do governor|
 자치도	|Self-Governing Province	자치도지사	Self-Governing Province Governor|
