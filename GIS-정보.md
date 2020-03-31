@@ -15,3 +15,15 @@
 주된 구획요인이 인구수이므로 아파트 단지 등이 여러 구역으로 분할되기도 함
 통계청 읍면동 경계를 따름
  
+
+서울특별시 |	Seoul Metropolitan City	|서울특별시장	Seoul Metropolitan City Mayor|
+광역시	|Metropolitan City	광역시장	Metropolitan City Mayor|
+도	|Do	|도지사	Do governor|
+자치도	|Self-Governing Province	자치도지사	Self-Governing Province Governor|
+시	|Si	|시장	head of a Si|
+자치시	|Self-Governing City	자치시장	Self-Governing City Mayor|
+군	|Gun	|군수	head of a Gun|
+구	|Gu	|구청장	head of a Gu|
+읍	|Eup	|읍장	head of a Eup|
+면	|Myeon	|면장	head of a Myeon|
+동	|Dong	|동장	head of a Dong|
