@@ -1,3 +1,4 @@
+## 집계구 
 ### 집계구 설정기준
 인구(기본요인) : 최적 500명. 최소 300명
 동질성요인 : 주택유형, 평균지가
@@ -15,6 +16,8 @@
 주된 구획요인이 인구수이므로 아파트 단지 등이 여러 구역으로 분할되기도 함
 통계청 읍면동 경계를 따름
  
+## 행정구역 영어로
+
 |제목|영어|제목|영어|
 |------|---|---|----|
 |서울특별시|Seoul Metropolitan City|서울특별시장 |Seoul Metropolitan City Mayor|
@@ -28,3 +31,10 @@
 |읍	|Eup	|읍장	|head of a Eup|
 |면	|Myeon	|면장	|head of a Myeon|
 |동	|Dong	|동장	|head of a Dong|
+
+
+## 대한민국 행정구역 SHP
+
+UTM-K(GRS80 타원체) 좌표계
+
+[대한민국 최신 행정구역(SHP) 다운로드](http://www.gisdeveloper.co.kr/?p=2332)
