@@ -57,34 +57,34 @@ UTM-K(GRS80 타원체) 좌표계
 중부원점(GRS80)-falseY:60000
 +proj=tmerc +lat_0=38 +lon_0=127 +k=1 +x_0=200000 +y_0=600000 +ellps=GRS80 +units=m +no_defs
 
-*EPSG:5185
+* EPSG:5185
 서부원점(GRS80)-falseY:60000
 +proj=tmerc +lat_0=38 +lon_0=125 +k=1 +x_0=200000 +y_0=600000 +ellps=GRS80 +units=m +no_defs
-*EPSG:5187
+* EPSG:5187
 동부원점(GRS80)-falseY:60000
 +proj=tmerc +lat_0=38 +lon_0=129 +k=1 +x_0=200000 +y_0=600000 +ellps=GRS80 +units=m +no_defs
-*EPSG:5188
+* EPSG:5188
 동해(울릉)원점(GRS80)-falseY:60000
 +proj=tmerc +lat_0=38 +lon_0=131 +k=1 +x_0=200000 +y_0=600000 +ellps=GRS80 +units=m +no_defs
 
 
 2. 지리원 표준(BESSEL)
-*EPSG:5174
+* EPSG:5174
 보정된 중부원점(Bessel): KLIS에서 중부지역에 사용중
 +proj=tmerc +lat_0=38 +lon_0=127.0028902777778 +k=1 +x_0=200000 +y_0=500000 +ellps=bessel +units=m +no_defs +towgs84=-115.80,474.99,674.11,1.16,-2.31,-1.63,6.43
 
-*EPSG:5173
+* EPSG:5173
 보정된 서부원점(Bessel): KLIS에서 서부지역에 사용중
 +proj=tmerc +lat_0=38 +lon_0=125.0028902777778 +k=1 +x_0=200000 +y_0=500000 +ellps=bessel +units=m +no_defs +towgs84=-115.80,474.99,674.11,1.16,-2.31,-1.63,6.43
 
-*EPSG:5176
+* EPSG:5176
 보정된 동부원점(Bessel): KLIS에서 동부지역에 사용중
 +proj=tmerc +lat_0=38 +lon_0=129.0028902777778 +k=1 +x_0=200000 +y_0=500000 +ellps=bessel +units=m +no_defs +towgs84=-115.80,474.99,674.11,1.16,-2.31,-1.63,6.43
 
-*EPSG:5175
+* EPSG:5175
 보정된 제주원점(Bessel): KLIS에서 제주지역에 사용중
 +proj=tmerc +lat_0=38 +lon_0=127.0028902777778 +k=1 +x_0=200000 +y_0=550000 +ellps=bessel +units=m +no_defs +towgs84=-115.80,474.99,674.11,1.16,-2.31,-1.63,6.43
 
-*EPSG:5177
+* EPSG:5177
 보정된 동해(울릉)원점(Bessel): KLIS에서 울릉지역에 사용중
 +proj=tmerc +lat_0=38 +lon_0=131.0028902777778 +k=1 +x_0=200000 +y_0=500000 +ellps=bessel +units=m +no_defs +towgs84=-115.80,474.99,674.11,1.16,-2.31,-1.63,6.43
