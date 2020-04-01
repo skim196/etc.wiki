@@ -35,6 +35,19 @@
 
 
 
+## ref_code
+
+* 통계지리정보서비스
+* 자료신청 서비스 설명 가운데
+https://sgis.kostat.go.kr/contents/shortcut/shortcut_05_02.jsp
+
+
+## 전수집계구 경계
+
+* 국가공간정보포털 오픈마켓
+http://data.nsdi.go.kr/dataset/20171206ds00004
+
+
 ## 대한민국 행정구역 SHP
 
 UTM-K(GRS80 타원체) 좌표계
