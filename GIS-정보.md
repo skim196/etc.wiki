@@ -101,3 +101,52 @@ UTM-K(GRS80 타원체) 좌표계
 * EPSG:5177
 보정된 동해(울릉)원점(Bessel): KLIS에서 울릉지역에 사용중
 +proj=tmerc +lat_0=38 +lon_0=131.0028902777778 +k=1 +x_0=200000 +y_0=500000 +ellps=bessel +units=m +no_defs +towgs84=-115.80,474.99,674.11,1.16,-2.31,-1.63,6.43
+
+
+## 추가 좌표
+
+1. 좌표계가 입력되지 않은 파일이란건 님이 올리신 shp 파일중 prj 파일이 존재 하지 않기 때문입니다...
+
+
+
+
+
+2. 5179로 지정 하는건   쉽게 말해서 때려 맞추는 거죠 ^^
+
+   하는 방법은 일반자료실에 있는 183번 글
+
+8. 기타 자료 좌표계가 정의되지 않은 파일의 좌표계 확인 과정과 On the fly 투영
+
+이 글을 읽어 보시면 많은 도움이 될꺼애용 ^^
+
+
+
+쉽게 생각 하시면 되용  우리 나라에서 사용 하는 좌표계는 몇개 안됩니다
+
+원점차이 - 서부 중부 동부 세계로 나뉜다고 보심 되구용 보통 좌표계에 west  central east 로 나누워져 있다고 보심 되요 요근래는 거즘 다 중부원점으로만 사용 됩니다 ^^
+
+
+
+지적도 - BESSEL 좌표계 (구좌표계) - 도쿄, 동경 좌표계 (예전에 쓰던 좌표계)
+
+          - Korean_1985_Modified_Korea_Central_Belt
+            WKID: 5174 Authority: EPSG
+
+수치지형도 - GRS80 (신) : 요즘 측량및 도면은 거의 이좌표계 입니다
+
+               - Korea_2000_Korea_Central_Belt_2010
+                 WKID: 5186 Authority: EPSG
+
+               -GRS80(구) : 예전좌표구요  북위 10만 차이 입니다..
+
+               -Korea_2000_Korea_Central_Belt
+                WKID: 5181 Authority: EPSG
+
+
+이 두 좌표계만 알아도 우리 나라 공공기관 및 모든 지도 및 측량 자료 공간정보 자료는 이 두좌표계로만 만들어 진다고 보시면 됩니다.. ^^
+
+
+지도의 경우는
+다음 지도의 경우, EPSG  5181 일명,  Korea_2000_Korea_Central_Belt 좌표계를
+네이버의 경우, EPSG   5179  Korea_2000_Korea_Unified_Coordinate_System
+VWorld의 경우, EPSG  3857  WGS_1984_Web_Mercator_Auxiliary_Sphere 좌표계를 사용합니다.
