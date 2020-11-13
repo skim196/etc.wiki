@@ -11,6 +11,10 @@ https://statkclee.github.io/data-science/ds-missing.html
 https://m.blog.naver.com/PostView.nhn?blogId=jinis_stat&logNo=221752546228&proxyReferer=https:%2F%2Fwww.google.com%2F
 
 
+한글깨질때
+
+http://r-bong.blogspot.com/2016/03/rstudio_26.html
+
 
 summarytools
 
